@@ -62,6 +62,20 @@ Features
 
 3. Personal Project
 Description: Independent software development project.
+Eclipse text based adventure game
+Description
+
+A first-person horror experience focused on atmosphere, environmental storytelling, and puzzles.
+Technologies
+
+    Eclipse
+    Blueprints
+    Java
+
+Features
+
+    Interactive Environment
+    Event-Based Storytelling
 
 TECHNICAL SKILLS
 
