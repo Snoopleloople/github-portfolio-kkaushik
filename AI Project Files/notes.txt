@@ -1,0 +1,13 @@
+Artificial Intelligence is the simulation of human intelligence by machines.
+
+Machine Learning allows systems to improve automatically through experience.
+
+Large Language Models use neural networks trained on massive text datasets.
+
+Game AI controls enemy behavior, pathfinding, and decision-making systems.
+
+Unreal Engine 5 is a popular game development engine used for modern games.
+
+Unity uses C# scripting to create gameplay systems and interactive experiences.
+
+Data structures improve performance in software and game development.
