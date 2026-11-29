@@ -43,6 +43,22 @@ Technologies:
 
 2. Course Project
 Description: Major academic software project.
+Visual Studio 2022 Aim Trainer Game
+Description
+
+A shooting game featuring player movement systems, enemy AI, collectibles, score tracking, and level progression.
+Technologies
+
+    C++
+    Visual Studio
+    LW Modeler
+
+Features
+
+    Character Controller
+    Enemy Behaviors
+    Collision Detection
+    Scoring System
 
 3. Personal Project
 Description: Independent software development project.
