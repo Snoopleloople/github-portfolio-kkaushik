@@ -84,6 +84,10 @@ materials and interact with them through natural language.
 
 [Source Code](https://github.com/Snoopleloople/ai-study-assistant)
 
+![Image of the project properly running](Images/AI_Project_Running.png)
+
+![Examples of the AI Features](Images/Study_Assistance_working.png)
+
 ---
 
 ## 🎮 Visual Studio 2022 Aim Trainer Game
