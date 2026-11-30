@@ -1,3 +1,7 @@
+/*
+Name: KArtikay Kaushik
+Project Function: Main cpp file that will be expanded upon and loaded into a web domain later.
+*/
 #include <iostream>
 #include <fstream>
 #include <vector>
@@ -8,6 +12,9 @@ using namespace std;
 
 vector<string> notes;
 
+/*
+Function to load and display the notes stored in the files.
+*/
 void loadNotes()
 {
     ifstream file("notes.txt");
@@ -40,6 +47,9 @@ void displayNotes()
     }
 }
 
+/*
+Topic Search Function.
+*/
 void searchTopic()
 {
     string keyword;
@@ -67,6 +77,9 @@ void searchTopic()
     }
 }
 
+/*
+Letting it generate a summary of the notes in the .txt
+*/
 void generateSummary()
 {
     cout << "\n===== AI SUMMARY =====\n";
@@ -79,6 +92,9 @@ void generateSummary()
     }
 }
 
+/*
+Flashcard creation
+*/
 void createFlashcards()
 {
     ofstream output("flashcards.txt");
@@ -97,6 +113,9 @@ void createFlashcards()
     cout << "\nFlashcards generated successfully.\n";
 }
 
+/*
+Quiz Generation function.
+*/
 void generateQuiz()
 {
     cout << "\n===== PRACTICE QUIZ =====\n";
