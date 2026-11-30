@@ -84,9 +84,11 @@ materials and interact with them through natural language.
 
 [Source Code](https://github.com/Snoopleloople/ai-study-assistant)
 
-![Image of the project properly running](Images/AI_Project_Running.png)
+##Image of the project properly running
+![Image of the project properly running](Images/Study_Assistant/AI_Project_Running.png)
 
-![Examples of the AI Features](Images/Study_Assistance_working.png)
+##Examples of the AI Features
+![Examples of the AI Features](Images/Study_Assistant/Study_Assistance_working.png)
 
 ---
 
